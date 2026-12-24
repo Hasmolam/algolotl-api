@@ -1,0 +1,37 @@
+{
+  "id": "py-u1-l1",
+  "unit_id": "py-u1",
+  "course_id": "python",
+  "title": "İlk Çıktı: print()",
+  "syntax_language": "python",
+  "questions": [
+    {
+      "id": "py-u1-l1-q1",
+      "type": "fill_blank",
+      "prompt": "Ekrana yazı yazdıran komutu tamamla.",
+      "code": "____(\"Merhaba\")",
+      "options": ["print", "input", "len"],
+      "answer": ["print"],
+      "explanation": "print, verilen değeri ekrana yazar."
+    },
+    {
+      "id": "py-u1-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "print(2 + 3) komutunun çıktısı nedir?",
+      "code": "print(2 + 3)",
+      "options": ["23", "5", "2 + 3", "Hata"],
+      "answer": "5",
+      "explanation": "Python önce 2 + 3 işlemini hesaplar, ardından 5 yazar."
+    },
+    {
+      "id": "py-u1-l1-q3",
+      "type": "matching",
+      "prompt": "İfadeleri doğru açıklamalarıyla eşleştir.",
+      "pairs": [
+        { "left": "print()", "right": "Ekrana çıktı yazar" },
+        { "left": "\"Merhaba\"", "right": "Metin (str) değeri" }
+      ],
+      "explanation": "Tırnak içindeki ifadeler metin tipindedir."
+    }
+  ]
+}
