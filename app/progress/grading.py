@@ -28,7 +28,7 @@ def _grade_fill_blank(question: dict[str, Any], submitted: Any) -> bool:
     expected = question["answer"]
     if not isinstance(submitted, list) or len(submitted) != len(expected):
         return False
-    for given, right in zip(submitted, expected):
+    for given, right in zip(submitted, expected, strict=True):
         if not isinstance(given, str):
             return False
         if normalize(given) != normalize(right):
